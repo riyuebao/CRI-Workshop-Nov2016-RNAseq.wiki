@@ -10,7 +10,7 @@ BDS RNAseq pipeline is designed to automate RNAseq analysis from raw sequencing 
 
 # Pipeline Overview
 
-![GMD_overview.png](to be updated)
+![rnaseq_overview.png](to be updated)
 
 ## System
 
