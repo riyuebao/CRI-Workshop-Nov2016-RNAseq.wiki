@@ -69,7 +69,6 @@ pipelines
 │   ├── Run_Alignment.bds
 │   ├── Run_PreProcessing.bds
 │   ├── Run_QualityControl.bds
-│   ├── Run_ReadCountMulti.bds
 │   ├── Run_ReadCountSingle.bds
 │   └── Run_RNAseqMetrics.bds
 ├── README.md
@@ -117,7 +116,7 @@ Run_RNAseqMetrics.bds          ## *Module 5* Collect RNAseq and alignment metric
 
 ## lib
 
-The **lib** directory contains all the library BDS scripts. An overview figure of all the tasks performed by these lib scripts is shown in the chapter [Home](https://bitbucket.org/cribioinformatics/exscaliburgmd/wiki/Home) as dashed boxes under main modules.
+The **lib** directory contains all the library BDS scripts. An overview figure of all the tasks performed by these lib scripts is shown in the chapter [Home](https://github.com/riyuebao/CRI-Workshop-Nov2016-RNAseq/wiki) as dashed boxes under main modules.
 
 ```
 #!bash
