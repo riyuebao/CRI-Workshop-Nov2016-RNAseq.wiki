@@ -1,9 +1,3 @@
----
-
-[TOC]
-
----
-
 The RNAseq pipeline is designed in highly modulated architecture, with dependencies precisely configured in between tasks. Functions/tasks can be easily added, modified, and removed if necessary without touching other parts of the pipeline. 
 
 The RNAseq pipeline is under active development and maintained for long-term use.
