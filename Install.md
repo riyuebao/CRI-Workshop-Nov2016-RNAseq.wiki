@@ -1,9 +1,3 @@
----
-
-[TOC]
-
----
-
 # Download
 
 Download the project as follows (you need to install [Git](http://git-scm.com/) first):
