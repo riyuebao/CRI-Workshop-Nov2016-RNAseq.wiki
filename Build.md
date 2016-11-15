@@ -1,9 +1,3 @@
----
-
-[TOC]
-
----
-
 In this chapter, we will introduce how to use the pipeline to perform analysis. This involves two steps: (1) To build a project (2) To submit the master script. At the end, we will use a small example to demonstrate the whole procedure. 
 
 # Build a project
