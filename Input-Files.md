@@ -1,9 +1,3 @@
----
-
-[TOC]
-
----
-
 In the previous chapters, we introduced the build script to build a project, and the master script to launch the pipeline. The build script requires two mandatory input files, the sample metadata table and pipeline configuration file. 
 
 Users are required to prepare these two input files. We will cover these in this chapter.
