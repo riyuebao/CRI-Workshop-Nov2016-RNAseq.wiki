@@ -22,7 +22,7 @@ The table may be prepared using Excel or any text editor. Please note
 
 * Please refrain from using strange characters or spaces in any of the fields. Underscore "_" and dots "." are recommended to connect strings.
 
-An example of the sample metadata table can be downloaded here: [NA12878trio.metadata.txt](https://bitbucket.org/cribioinformatics/exscaliburgmd/src/74fc2b83c7252c79e646c7a2c3166484f5aa4569/example/NA12878trio.metadata.txt?at=master). It is also provided in the directory *example* that comes with the pipeline installation package.
+An example of the sample metadata table can be downloaded here: [DLBC.metadata.txt](https://github.com/riyuebao/CRI-Workshop-Nov2016-RNAseq/blob/master/pipeline/test/DLBC.metadata.txt). It is also provided in the directory *test* that comes with the pipeline installation package.
 
 The table schema is described below.
 
